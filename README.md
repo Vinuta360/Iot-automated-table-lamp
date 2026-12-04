@@ -3,7 +3,7 @@
 A smart table lamp that can be controlled remotely over the internet using a smartphone app.
 
 ## Components
-**Hardware:** NodeMCU ESP8266, 2 channel relay, breadboard, jumper wires, LED, switch board
+**Hardware:** NodeMCU ESP8266, 2 channel relay, breadboard, jumper wires, LED, switch board.   
 **Software:** Arduino IDE, Blynk app
 
 ## How it works
